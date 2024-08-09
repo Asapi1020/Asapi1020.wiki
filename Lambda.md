@@ -40,3 +40,6 @@
   * Preferencesから管理者アクセス権をONにする
 * `sam build`ができない
   * samはlambdaのプロジェクトのルート（template.yamlがある階層）で実行するが、pnpmはアプリのルートで実行する。これを誤って操作すると色々なバグと出会える。
+
+# 参考リンク
+* [環境変数の読み込み方](https://qiita.com/KWS_0901/items/99e4462ce4a4fad15eb2)
