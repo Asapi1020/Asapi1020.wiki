@@ -1,4 +1,5 @@
 # 環境設定
+## ローカル開発環境
 * AWS CLI:　[AWS CLIの最新バージョンのインストールまたは更新](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/getting-started-install.html)
 * SAM CLI と AWS Tool Kit のインストール: [AWS サーバーレスのローカル開発環境を整備する](https://aws.amazon.com/jp/builders-flash/202303/serverless-local-dev-environment/)
   * SAM CLIのインストール
@@ -23,9 +24,19 @@
 ## Typescript向けにプロジェクトを初期設定 (optional)
 * [AWS SAMを使ってみる（nodejs TypeScript版）](https://zenn.dev/toccasystems/articles/aws-sam-setup)
 
+# 開発
+## ローカル
+* SAMのコマンド
+  ```sh
+  sam build
+  sam local invoke
+  sam local start-api
+  ```
 
 # トラブルシューティング
-* sam local invoke でDockerが認識されない
+* `sam local invoke` でDockerが認識されない
   * Rancher Desktopがインストールされていて、起動されていることを確認
   * 再起動を試してみる
   * Preferencesから管理者アクセス権をONにする
+* `sam build`ができない
+  * samはlambdaのプロジェクトのルート（template.yamlがある階層）で実行するが、pnpmはアプリのルートで実行する。これを誤って操作すると色々なバグと出会える。
