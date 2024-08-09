@@ -19,7 +19,7 @@ ALTER USER 'root'@'localhost' IDENTIFIED BY '新しいパスワード'; # パス
     mysql -h <IP> -P 3306 -u <USER> -p <DATABASE>
     ```
   * my.cnfを探して編集
-    ```
+    ```ini
     [mysqld]
     bind-address = 0.0.0.0
     ```
