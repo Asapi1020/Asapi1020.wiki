@@ -1,3 +1,8 @@
+## publish時の設定
+* 公開するファイルの指定
+  * package.jsonで"files": []を設定
+  * .npmignoreで除外ファイルを設定
+
 ## 多くは使わないコマンドめも
 ```sh
 npm login # npmアカウントでログイン
