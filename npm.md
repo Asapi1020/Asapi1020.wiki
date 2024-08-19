@@ -7,7 +7,7 @@
   npm version patch  # または minor, major
   ```
 
-## 多くは使わないコマンドめも
+## コマンド
 ```sh
 npm login # npmアカウントでログイン
 ```
@@ -16,6 +16,9 @@ npm config get userconfig # .npmrcの保存場所を確認
 ```
 ```sh
 npm init --scope=@your-username # スコープ付きパッケージの初期化
+```
+```sh
+npm pack # publishせずにローカルでpackageを確認できる
 ```
 ```sh
 npm publish --access public # 無料アカウントではpublic必須
