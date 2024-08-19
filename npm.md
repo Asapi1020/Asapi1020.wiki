@@ -2,6 +2,10 @@
 * 公開するファイルの指定
   * package.jsonで"files": []を設定
   * .npmignoreで除外ファイルを設定
+* Versionの更新
+  ```sh
+  npm version patch  # または minor, major
+  ```
 
 ## 多くは使わないコマンドめも
 ```sh
