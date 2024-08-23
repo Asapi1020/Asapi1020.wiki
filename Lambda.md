@@ -22,7 +22,15 @@
 
 
 ## Typescript向けにプロジェクトを初期設定 (optional)
-* [AWS SAMを使ってみる（nodejs TypeScript版）](https://zenn.dev/toccasystems/articles/aws-sam-setup)
+```sh
+sam init --runtime nodejs20.x
+# 回答例
+1 - AWS Quick Start Templates
+1 - Hello World Example
+2 - Hello World Example TypeScript
+# ここで聞かれるオプションはすべてNでよい
+```
+* 参考：[AWS SAMを使ってみる（nodejs TypeScript版）](https://zenn.dev/toccasystems/articles/aws-sam-setup)
 
 # 開発
 ## ローカル
