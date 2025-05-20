@@ -5,5 +5,6 @@
   * [[GAS]]
   * [[React]]
 * [[MySQL]]
+* [[Redis]]
 * AWS
   * [[Lambda]] 
