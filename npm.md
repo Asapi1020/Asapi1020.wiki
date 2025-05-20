@@ -19,9 +19,15 @@ npm init --scope=@your-username # スコープ付きパッケージの初期化
 ```
 ```sh
 npm pack # publishせずにローカルでpackageを確認できる
+# 生成したファイルを直接npm installすることもできる
 ```
 ```sh
 npm publish --access public # 無料アカウントではpublic必須
+```
+```sh
+npm link --local # 現在のディレクトリ下でビルドしたpackageを利用可能にする
+npm link # グローバルにビルド済みpackageを利用可能にする
+# パスを参照するので再ビルドすると即座に反映される
 ```
 
 ## トラブルシューティング
